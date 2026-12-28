@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "MEDTRACK — Private Medicine Tracker",
+  "short_name": "MEDTRACK",
+  "description": "Local-first, privacy-focused medicine scheduling, dose tracking, inventory alerts, and adherence reporting.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "theme_color": "#060b16",
+  "background_color": "#060b16",
+  "categories": ["health", "medical", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Doses",
+      "short_name": "Today",
+      "url": "./?tab=today",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Medicines",
+      "short_name": "Meds",
+      "url": "./?tab=meds",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Inventory",
+      "short_name": "Stock",
+      "url": "./?tab=inventory",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
